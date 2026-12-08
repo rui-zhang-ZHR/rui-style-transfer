@@ -1,0 +1,6 @@
+# 云端部署依赖
+# 固定 OpenCV 4.x：OpenCV 5.x 已移除 readNetFromTorch，.t7 模型会加载失败
+streamlit>=1.40,<2
+numpy>=1.26,<2
+opencv-python-headless==4.12.0.88
+onnxruntime>=1.18,<2
